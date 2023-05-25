@@ -2,7 +2,8 @@ Discussionsの使い方を書いていきます。　（仮）
 
 # Github Discussions の良い点
 Github Discussions には以下のようなメリットがあるとされています。
-※https://zenn.dev/def_yuisato/articles/e48b30db131801　より引用
+※https://zenn.dev/def_yuisato/articles/e48b30db131801
+より引用
 
 ## ① やりとりをログとして残せる
 Slack などのコミュニケーションツールでレポジトリに関するやりとりをすることも多くあるかと思いますが、会話が流れてしまうために、同じ問題が繰り返されるという問題点があります。
