@@ -2,7 +2,7 @@
 
 issueからもしくは[Project](https://github.com/orgs/code-polaris/projects/3)からチケットの確認が出来ます([Project](https://github.com/orgs/code-polaris/projects/3)から見た方が分かりやすいかもしれない)
 
-Issueの基本については(ここ)[https://docs.github.com/ja/issues/tracking-your-work-with-issues/about-issues]を参照
+Issueの基本については [ここ](https://docs.github.com/ja/issues/tracking-your-work-with-issues/about-issues)を参照
 
 
 # この輪読会での使い方
