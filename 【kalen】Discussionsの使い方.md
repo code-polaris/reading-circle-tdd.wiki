@@ -7,6 +7,17 @@ Github Discussions には以下のようなメリットがあるとされてい�
 ※https://zenn.dev/def_yuisato/articles/e48b30db131801
 より引用
 
+# この勉強会でのDiscussionの使い方（とissueとの使い分け）
+
+Issue →　勉強会で進めていく本の範囲の進捗管理&その月に進める本の範囲に関する質問などのコミュニケーション
+お手本として作っているこちらのIssueをご覧ください。
+https://github.com/code-polaris/reading-circle-tdd/issues/9
+
+Discussion → 本とは直接関係ない相談事などをコミュニケーションする場
+お手本として作っているこちらのDiscussionをご覧ください。
+https://github.com/code-polaris/reading-circle-tdd/discussions/11
+
+
 ### 1. やりとりをログとして残せる
 SlackやDiscodeなどのコミュニケーションツールでレポジトリに関するやりとりをすることも多くあるかと思いますが、会話が流れてしまうために、同じ問題が繰り返されるという問題点があります。ドキュメントを更新すれば済む話ではあるのですが、優先順位が低かったりしてなかなか手が回らず、更新を忘れてしまった...みたいなことは割とあるようです。Github Discussions を使えば、そのやりとりがログとして残り、他のメンバーにも共有することができます。
 
