@@ -6,10 +6,14 @@ Issueの基本については [ここ](https://docs.github.com/ja/issues/trackin
 
 
 Projectはこんな感じの見た目です
-![ProjectBoard](https://github.com/code-polaris/reading-circle-tdd/assets/12100393/07b066f9-cec6-429d-b2bb-9beb7a5d3898)
+
+<img alt="ProjectBoard" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/07b066f9-cec6-429d-b2bb-9beb7a5d3898" width="50%"/>
+
 
 チケットはこんな感じで作られます
-![ticketSample](https://github.com/code-polaris/reading-circle-tdd/assets/12100393/0a8981d2-c592-4631-9080-e4227ba16f46)
+
+<img alt="TicketSample" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/0a8981d2-c592-4631-9080-e4227ba16f46" width="50%"/>
+
 
 # この輪読会での使い方
 
@@ -21,7 +25,8 @@ Projectはこんな感じの見た目です
 * チケットをsubscribeしておくと、誰かがコメントを残した時に気づいて助けやすくなるので、各チケットをsubscribeしておくの推奨します
 
 subscribeはチケットの右側の部分から行えます(notificationsのセクション)
-![image](https://github.com/code-polaris/reading-circle-tdd/assets/12100393/0d31f939-7d75-4b2b-aa7d-974b4b1d51e9)
+
+<img alt="how-to-subscribe-notification" width="50%" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/0d31f939-7d75-4b2b-aa7d-974b4b1d51e9" />
 
 
 * 何か詰まった箇所があった場合はcomment にコメントを残して下さい(誰かしらメンションを残すもしくはDiscord内でリンクを共有して貰えると、見逃しを防げるのでオススメです)
