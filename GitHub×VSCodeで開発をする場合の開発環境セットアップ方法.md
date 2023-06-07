@@ -44,31 +44,94 @@ VSCodeのTerminal>New Terminalでターミナルを開いて、
 ![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/1021672d-377a-40b5-81e8-baac48ecaa68)
 
 `git -v`のコマンドを実行してgitのバージョンが返ってきたらOKです。
-![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/6f08c99d-4db3-4608-8eac-90d454cf7036)
-
-
-## usernameとuseremailを設定
-ソースコードをコミットするときに使用する名前とメアドを設定
-`git config --global user.name {設定したいユーザー名}`
-'git config --global user.email {設定したいメールアドレス}'
-![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/69d94ef2-ccc6-4367-a781-552df7ace01c)
-![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/f3d1e770-38c1-4115-aa90-42b30a6c13da)
-
-このRepositoryを使う時専用の名前を設定したい！という場合は`global`の部分を`local`に変えてください。
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/6f08c99d-4db3-4608-8eac-90d454cf7036)<br>
 
 # RepositoryをVSCodeにCloneする
 ## ソースコード管理用のフォルダを作成
-Repositoryからcloneしたソースコードを格納する場所を自分のローカルPCに作ります。
+Repositoryからcloneしたソースコードを格納する場所を自分のローカルPCに作ります。<br>
 場所はどこでも大丈夫ですが、ここではPC>documentの中にCodePolarisというフォルダを作り、その中に`reading-cicle-tdd`というフォルダを新規作成します。
+<br>
 ![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/0b85ff62-fd77-4711-8509-3deab0e4a994)
-ここにこの勉強会で使う[Repository](https://github.com/code-polaris/reading-circle-tdd)のソースコードをCloneします。
+<br>
+ここにこの勉強会で使う[Repository](https://github.com/code-polaris/reading-circle-tdd)のソースコードをCloneします。<br>
 
 [この勉強会で使用するRepository](https://github.com/code-polaris/reading-circle-tdd)にアクセスして、
 Codeのボタンをクリックして、RepositoryのURLをコピー
-![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/f441effa-a273-4ed6-8cac-a48ec9846a5b)
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/f441effa-a273-4ed6-8cac-a48ec9846a5b)<br>
 
 VSCodeのターミナルで`git clone {cloneしたいbranchのURL}`　←コピーしたURLを設定　を実行
-![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/9ade5981-d40a-4c67-afb9-11c1d8d30520)
+
+## ワークスペースをcloneしたRepositoryに変更
+CloneしたrepositoryにVSCodeのワークスペースを変更します。<br>
+File>Open Floder を選択
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/ac63d51b-36db-4f4a-b344-251cfee1cbaf)<br>
+
+そうすると、作成したフォルダの中にreading-circlr-tddというフォルダができているので、これを選択します（これがrepositoryからcloneしたソースコードが入ってるフォルダです）<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/80896175-4d62-4775-af87-95a74d782a02)><br>
+
+フォルダを選択するとVSCodeのワークスペースが切り替わります。<br>
+
+また、この操作はターミナルのコマンドで`cd {切替先ディレクトリのパス}`を実行しても同じ結果になります。
+
+## usernameとuseremailを設定
+Repositoryにソースコードをコミットするときに使用する名前とメアドを設定<br>
+`git config --global user.name {設定したいユーザー名}`<br>
+`git config --global user.email {設定したいメールアドレス}`<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/69d94ef2-ccc6-4367-a781-552df7ace01c)<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/f3d1e770-38c1-4115-aa90-42b30a6c13da)<br>
+
+このRepositoryを使う時専用の名前を設定したい！という場合は`global`の部分を`local`に変えてください。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/9ade5981-d40a-4c67-afb9-11c1d8d30520)<br>
+
+# branchの作成
+(repositoryのページ)[https://github.com/code-polaris/reading-circle-tdd]にアクセス<br>
+
+branchを選択
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/cc9e5e6a-9834-495e-921e-e623b6aed8a2)<br>
+
+branch名を入力（branch戦略に従い、自分の名前で作ります）。branch sourceはmainのままでOkです。<br>
+Create branchでbranch作成<br>
+![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/abe4e4af-9b67-4421-93e2-224353963b85)
+branchができました。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/b6772be8-9696-4011-bce5-bc8c95795631)<br>
+このGitHub上に作成されているbranchがremote branchです。このremote branchをVSCodeから取得してローカルで作業できるようにします。<br>
+
+## VSCodeから作成したbranchを取得する
+VSCodeのターミナルから`git fetch`を実行してremote branchを取得します。<br>
+![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/55e952e0-8050-4592-b192-2f7a5ae3763d)
+[new branch]の所にさきほど作成したremote branchがでてきました。
+
+## remote branchを基にローカルの作業ブランチを作成
+VSCodeの左下には現在いるbranchが表示されています。今はmainブランチにいます。<br>
+このままここで作業してしまうとmain branch（全員で共有する完璧なソースコードしか入っていてはいけない）がめちゃくちゃになってしまうので、自分の作業ブランチを作って切り替えます。（ここで自分がいるブランチを確認するようにして下さい）<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/e55e4e17-0126-4130-a2f0-d5806b0226f3)<br>
+
+赤枠のブランチ名、`main`の箇所をクリックします。そうするとVSCodeの画面上中央にブランチの切替先候補がこんな感じで表示されるので、先ほど作成した自分のremote branchを選択してください。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/e20f773d-f866-45b9-9058-5a04524e8640)<br>
+
+無事に切り替わりました。これで作成したremote branchをベースにローカルの作業ブランチの作成、ブランチの切り替えができました。<br>
+ここでの変更はcommit→Push→コードレビュー後にmainにmergeされない限りは他の人の作業環境から隔離されているので、好きに開発して下さい。
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/e3dd1bde-5cac-40ed-8c21-4cae9ef4ffd8)<br>
+
+ちなみに、この作業ブランチ作成&切り替えはコマンドだと`git checkout -b {切り替えたいブランチ名}`になるので、コマンドでやりたい方はVSCodeのターミナルでこんな風に書いて実行して下さい。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/b60ab4bc-78b8-4bef-9e9b-9ec5f8a0ad54)<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
