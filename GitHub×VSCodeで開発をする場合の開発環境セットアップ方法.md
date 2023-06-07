@@ -153,35 +153,34 @@ Changesの下に変更を加えたファイルが表示されます。ファイ�
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/22189104-2304-423f-a696-2a111845cab4)<br>
 コミットメッセージはどんな変更をしたのかわかりやすいメッセージがよいです。<br>
 
-## Push（コードレビュー依頼をするとき）
+ちなみにcommitをコマンドでやる場合は、以下をターミナルで実行して下さい。<br>
+`git commit -m {コミットメッセージ}`
+
+## Push&Pull Request作成（コードレビュー依頼をするとき）
 コミットすると、こんな感じでコミットボタンのテキストがSync Changesに変わります。<br>
 もうこのbranchに対してこれ以上変更はしない！というときは、Sync Changesを押下すると、コミットしたローカルの作業ブランチの内容がremote branchに同期されます。<br>
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/4ecea678-6707-4436-a99e-92815a3611ca)<br>
+まだあとで色々変更加えたいわ～という場合は無視して、これ以上変更するものがなくなるまでcommitしていって大丈夫です。
 
 remote branchにcommitをpushしますよ、というメッセージが出てくるので、OKを選択<br>
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/282f8f6d-ebcb-43c0-bca2-b3edaa065fc1)<br>
 
+初回だとGitHubアカウントのAuthentificationが求められるかもなので、認証してください。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/3d96ce16-d3b6-43e8-bc64-111a82b57457)<br>
 
+Pushをコマンドでやる場合は、以下をターミナルで実行して下さい。
+`git push origin {pushするbranch名}`
 
+[repositoryのページ](https://github.com/code-polaris/reading-circle-tdd)に行くと、こんな感じでPull Requestを作成しますか？と出てくるので、comapre and pull requestを選択<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/d2430113-5339-4a24-bddd-e7dd3665ce7b)<br>
 
+### Reviewerを設定
+どんな変更を加えたかを書きます。
+Reviewers > 設定ボタンの箇所でコードをレビューしてもらう人を設定します。<br>
+※特にこの人に見てもらいたいというのがなければ、(yuriemori)かしのさん(shino51)を設定して頂ければ
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/30a67a29-c003-44c2-a79d-498e6c08c50a)<br>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+設定が完了したらCreate pull requestを押下します。これでコードレビュー依頼完了です。おめでとう！
 
 
 
