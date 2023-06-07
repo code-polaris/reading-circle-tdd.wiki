@@ -180,7 +180,8 @@ Reviewers > 設定ボタンの箇所でコードをレビューしてもらう�
 ※特にこの人に見てもらいたいというのがなければ、(yuriemori)かしのさん(shino51)を設定して頂ければ
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/30a67a29-c003-44c2-a79d-498e6c08c50a)<br>
 
-設定が完了したらCreate pull requestを押下します。これでコードレビュー依頼完了です。おめでとう！
+設定が完了したらCreate pull requestを押下します。これでコードレビュー依頼完了です。おめでとう！<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/3b334cab-5243-450b-be46-43d2cbea1707)<br>
 
 
 
