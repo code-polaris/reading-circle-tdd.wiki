@@ -2,13 +2,13 @@ VSCodeを使っている方、Git Bashのコマンドよくわからんという
 ※この説明書の中にある{XXX}は変数です{}。の中身はその時に応じた値を設定してください。
 
 # はじめに
-下記のサイトからGitをインストールする。
-https://git-scm.com/downloads
-※Gitインストール手順は下記のサイトをご覧ください。
-https://sukkiri.jp/technologies/devtools/git/git_win.html
+下記のサイトからGitをインストールする。<br>
+https://git-scm.com/downloads<br>
+※Gitインストール手順は下記のサイトをご覧ください。<br>
+https://sukkiri.jp/technologies/devtools/git/git_win.html<br>
 
-持っていない方はVSCodeを下記サイトからインストールして下さい。
-https://code.visualstudio.com/download
+持っていない方はVSCodeを下記サイトからインストールして下さい。<br>
+https://code.visualstudio.com/download<br>
 
 
 ## VSCodeにGit関連の拡張機能を追加
