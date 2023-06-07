@@ -1,4 +1,5 @@
-VSCodeを使っている方、Git Bashのコマンドよくわからんという方はこちらをご覧ください。
+VSCodeを使っている方、Git Bashのコマンドよくわからんという方はこちらをご覧ください。<br>
+※この説明書の中にある{XXX}は変数です{}。の中身はその時に応じた値を設定してください。
 
 #　はじめに
 下記のサイトからGitをインストールする。
@@ -8,6 +9,7 @@ https://sukkiri.jp/technologies/devtools/git/git_win.html
 
 持っていない方はVSCodeを下記サイトからインストールして下さい。
 https://code.visualstudio.com/download
+
 
 ## VSCodeにGit関連の拡張機能を追加
 [Git Lens](https://gitlens.amod.io/)
@@ -101,7 +103,7 @@ VSCodeのターミナルから`git fetch`を実行してremote branchを取得�
 ![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/55e952e0-8050-4592-b192-2f7a5ae3763d)
 [new branch]の所にさきほど作成したremote branchがでてきました。
 
-## remote branchを基にローカルの作業ブランチを作成
+## remote branchを基にローカルの作業ブランチを作成&切替
 VSCodeの左下には現在いるbranchが表示されています。今はmainブランチにいます。<br>
 このままここで作業してしまうとmain branch（全員で共有する完璧なソースコードしか入っていてはいけない）がめちゃくちゃになってしまうので、自分の作業ブランチを作って切り替えます。（ここで自分がいるブランチを確認するようにして下さい）<br>
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/e55e4e17-0126-4130-a2f0-d5806b0226f3)<br>
@@ -115,6 +117,62 @@ VSCodeの左下には現在いるbranchが表示されています。今はmain�
 
 ちなみに、この作業ブランチ作成&切り替えはコマンドだと`git checkout -b {切り替えたいブランチ名}`になるので、コマンドでやりたい方はVSCodeのターミナルでこんな風に書いて実行して下さい。<br>
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/b60ab4bc-78b8-4bef-9e9b-9ec5f8a0ad54)<br>
+
+# 作業に入る前に(main branchをpull)
+main branchと自分の作業branchとのconflictを避けるためにmain branchをpullして、一旦main branchの最新の状態を取得します。<br>
+赤枠のソース管理アイコンを選択>黄色矢印の三点リーダーを選択> Pull, Push > Pull from...を選択<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/ba474db3-e788-4212-b03f-95cf7c9ad2d3)<br>
+VSCodeの上中央にPullする候補のbranchが出てくるので、origin/mainを選択<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/54b2a648-2417-4c23-81cd-722210215ced)<br>
+
+これでmain branchのpullができます。
+他の人と変更が被らないように、できるだけこまめにmain branchからpullしてください。<br>
+コマンドでは、`git pull origin{pullしたいburanch名}`でできるので、`git pull origin main`を実行して下さい。<br>
+特にcommit前、Push前はmain branchの内容を取得してconflictが起きないようにしましょう。
+
+## コミット（一時保存）
+### ステージング（コミット準備）
+色々変更を加えて、一時保存したい！というときは今のlocal branchの作業内容を一旦remote branchにcommitします。<br>
+VSCodeの左メニューからソース管理アイコンを選択します。（変更があるとこんな風に1とか数字が出ます。これは変更の数です）<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/0c3725a0-b5b0-4e38-9241-301b02507bfc)<br>
+Changesの下に変更を加えたファイルが表示されます。ファイルをクリックすると変更箇所が見えるので、意図通りの変更になってるかチェックします。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/cb26fe47-d18d-448d-a200-f175f190555a)<br>
+問題無ければ、黄色矢印で示されている+ボタンを押下してステージ（コミットする為の準備）します。Commitしたいものだけをステージするようにして下さい。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/caa4e170-2d41-4539-b3eb-fd7d3ecee336)<br>
+そうすると、Staged Changesにファイルが移動します。「やっぱcommitするのやめるわ！」という場合は-ボタンを押下してunstageしてください。
+![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/c5c19d8f-953e-4326-9e9e-4f15289d172e)
+
+コマンドでやる場合：
+特定のファイルのみステージする場合は`git add {file_name}`でステージできます。<br>
+複数ある場合はfile nameをスペースで区切って下さい。<br>
+全部の変更をステージする場合は、`git add .`を実行して下さい。<br>
+特定のファイルのステージングを解除する際は、`git restore --staged {file_name}`<br>
+全部の変更のステージングを解除する際は、`git restore --staged .`
+
+では変更対象をステージしたところで、コミットします。こんな感じでコミットメッセージを書いて、✓Commitボタンを押下します。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/22189104-2304-423f-a696-2a111845cab4)<br>
+コミットメッセージはどんな変更をしたのかわかりやすいメッセージがよいです。<br>
+
+## Push（コードレビュー依頼をするとき）
+コミットすると、こんな感じでコミットボタンのテキストがSync Changesに変わります。<br>
+もうこのbranchに対してこれ以上変更はしない！というときは、Sync Changesを押下すると、コミットしたローカルの作業ブランチの内容がremote branchに同期されます。<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/4ecea678-6707-4436-a99e-92815a3611ca)<br>
+
+remote branchにcommitをpushしますよ、というメッセージが出てくるので、OKを選択<br>
+<br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/282f8f6d-ebcb-43c0-bca2-b3edaa065fc1)<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
