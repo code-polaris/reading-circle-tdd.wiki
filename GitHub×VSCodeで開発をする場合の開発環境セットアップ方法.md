@@ -177,7 +177,12 @@ Pushをコマンドでやる場合は、以下をターミナルで実行して�
 ### Reviewerを設定
 どんな変更を加えたかを書きます。
 Reviewers > 設定ボタンの箇所でコードをレビューしてもらう人を設定します。<br>
-※特にこの人に見てもらいたいというのがなければ、(yuriemori)かしのさん(shino51)を設定して頂ければ
+※特にこの人に見てもらいたいというのがなければ、以下のメンバーを適当にレビュアーに指定してください（書いてある言語以外もでもOKです）。
+C# →yuriemori
+Java →しのさん(shino51)
+Python →kalenさん(kalen573)　
+
+を設定して頂ければ
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/30a67a29-c003-44c2-a79d-498e6c08c50a)<br>
 
 設定が完了したらCreate pull requestを押下します。これでコードレビュー依頼完了です。おめでとう！<br>
