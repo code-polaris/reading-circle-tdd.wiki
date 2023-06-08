@@ -28,6 +28,13 @@ subscribeはチケットの右側の部分から行えます(notificationsのセ
 
 <img alt="how-to-subscribe-notification" width="50%" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/0d31f939-7d75-4b2b-aa7d-974b4b1d51e9" />
 
+チケットを個別で開いた状態でしかnotificationのセクションは出てこないので、project経由でチケットを開く場合は、チケットのタイトル部分をクリックして、個別でチケットを表示してください。
+
+<img alt="issue_from_project" width="50%" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/edf98cc9-2c92-4bcf-a955-3fd86af1421c" />
+<br />
+↓
+<br />
+<img alt="individual_issue_ticket" width="50%" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/cf64afc6-1b45-4a7d-8255-b6d3c48295f8" />
 
 * 何か詰まった箇所があった場合はcomment にコメントを残して下さい(誰かしらメンションを残すもしくはDiscord内でリンクを共有して貰えると、見逃しを防げるのでオススメです)
 
