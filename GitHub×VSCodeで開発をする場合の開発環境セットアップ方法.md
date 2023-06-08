@@ -156,7 +156,7 @@ Changesの下に変更を加えたファイルが表示されます。ファイ�
 ちなみにcommitをコマンドでやる場合は、以下をターミナルで実行して下さい。<br>
 `git commit -m {コミットメッセージ}`
 
-## Push&Pull Request作成（コードレビュー依頼をするとき）
+## Push&Pull Request作成（コードレビュー依頼をするとき：これは月1集まったときにやりましょう/慣れてる人はその月の分の章が終わったらPushしてPR出してもよいです）
 コミットすると、こんな感じでコミットボタンのテキストがSync Changesに変わります。<br>
 もうこのbranchに対してこれ以上変更はしない！というときは、Sync Changesを押下すると、コミットしたローカルの作業ブランチの内容がremote branchに同期されます。<br>
 <br>![image](https://github.com/code-polaris/reading-circle-tdd/assets/60845198/4ecea678-6707-4436-a99e-92815a3611ca)<br>
