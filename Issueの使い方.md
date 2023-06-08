@@ -28,11 +28,15 @@ subscribeはチケットの右側の部分から行えます(notificationsのセ
 
 <img alt="how-to-subscribe-notification" width="50%" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/0d31f939-7d75-4b2b-aa7d-974b4b1d51e9" />
 
-チケットを個別で開いた状態でしかnotificationのセクションは出てこないので、project経由でチケットを開く場合は、チケットのタイトル部分をクリックして、個別でチケットを表示してください。
+チケットを個別で開いた状態でしかnotificationのセクションは出てこないので、project経由でチケットを開く場合は、チケットのタイトル部分をクリックして、別窓でチケットを表示してください。
 
 <img alt="issue_from_project" width="50%" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/edf98cc9-2c92-4bcf-a955-3fd86af1421c" />
 <br />
-↓
+<br />
+
+**↓**
+
+<br />
 <br />
 <img alt="individual_issue_ticket" width="50%" src="https://github.com/code-polaris/reading-circle-tdd/assets/12100393/cf64afc6-1b45-4a7d-8255-b6d3c48295f8" />
 
@@ -42,3 +46,5 @@ subscribeはチケットの右側の部分から行えます(notificationsのセ
 
 * 本の内容と関係のない問題が発生した場合、別で[Discussion](https://github.com/code-polaris/reading-circle-tdd/discussions/11)のチケットを作り、Discord内で共有もしくは、毎週の集まりの時に共有します
   * Discussionの使い方については、[Wiki](https://github.com/code-polaris/reading-circle-tdd/wiki)を参照して下さい
+
+<br/>
