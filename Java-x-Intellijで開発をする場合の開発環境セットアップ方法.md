@@ -50,9 +50,28 @@ File -> Project Structure -> Platform Settings下にあるSDK をクリック
 
 ![image](https://github.com/code-polaris/reading-circle-tdd/assets/12100393/827153ed-7303-486b-ace0-9d12bdfea58a)
 
+4. ```File -> New -> Project From Version Control``` を選び、更に```Repository URL``` で、**先にDirectoryの場所を入力して**から、URLを入力します(そっちの方が面倒臭くならないからです)
+URLには、ここのメインのURL(https://github.com/code-polaris/reading-circle-tdd)を入力します
 
-## コンパイルエラーになっちゃった場合
+
+![image](https://github.com/code-polaris/reading-circle-tdd/assets/12100393/029749b2-6044-4520-a555-6a4e8cb00c61)
+
+上の、黄色い線の所は特に気を付けて下さい。もし、自身のProjectフォルダーのみを指定してしまったらえらいことになります！
+なお、Directoryが先に入力されていた場合は、ここは自動的に追加されますので安心してください。
+
+
+5．左下に```main```と書かれてあると思いますが、それは今あなたがmain branchにいるという意味です。自分の作成したブランチに切り替えましょう
+右下の```main```をクリック```->Remote Branchesの中からあなたの名前のブランチを探す->CheckOut```
+
+![image](https://github.com/code-polaris/reading-circle-tdd/assets/12100393/e857b0ad-1caf-4d79-8569-95990513ecc1)
+
+
+これで、無事ブランチが切り替わりました！
+
+6．SourceとTestsをModuleに追加する
 Application.javaとApplicationTest.javaを開いた際に、エラーが出てしまう場合、```File -> Project Structure -> Project Settings -> Modules``` から、SourceとTestsを追加する必要があるかもしれません。
 
+7. Invalidate Cacheをする
+tbc
 
 
